@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    background-image: url(image/wallpaperflare.com_wallpaper\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    scrollbar-width: none;
+}
+
+.all {
+    box-shadow: 2px 2px 22px rgba(255, 255, 255, 0.104) inset ,-1px -1px 20px  rgba(255, 255, 255, 0.068) inset  ;
+    border-radius: 4px ;
+}
+
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+form {
+    box-shadow: 2px 2px 12px black;
+    border-radius: 40px ;
+    padding:30px;
+    display: flex;
+    width: 50%;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.034) ,rgba(255, 255, 255, 0.24),rgba(0, 0, 0, 0.135));
+    width: 300px;
+}
+form:hover{
+    transition: 2s;
+    border-radius: 63px;
+    box-shadow: 2px 2px 22px rgb(142, 142, 142);
+    padding: 20px;
+   width: 350px;
+
+}
+
+input {
+     border: none;
+    outline: none;
+    padding:10px 5px ;
+    flex-basis: 300px;  
+}
+
+input ,button{
+
+    padding:10px 5px;
+    flex-basis: 300px;
+    
+    border-radius: 20px  60px 10px 40px;
+}
+input ,button:hover{
+    transition: 3s;
+    padding:15px 7px;
+    flex-basis: 320px;
+    
+    border-radius: 50px 20px;
+
+}

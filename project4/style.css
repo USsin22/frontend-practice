@@ -1,0 +1,85 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e7e7ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 300px;
+  text-align: center;
+  border-radius: 20px 30px;
+  background-color: rgb(247, 247, 247);
+  box-shadow: 2px 2px 2px black, -2px -2px 2px black ;
+}
+.profile img {
+  
+  width: 150px;
+  align-items: center;
+  border-radius: 50%;
+  border: 2px solid;
+   box-shadow: 2px 2px 2px black, -2px -2px 2px black ;
+  
+}
+.profile{
+  background-image: linear-gradient(180deg,#4a80aab6, #bed8fb ,#a9c6ec , rgb(247, 247, 247)70%);
+    padding:10px;
+
+    border-radius: 18px 28px;
+
+    
+  }
+  .text {
+  text-transform: capitalize;
+  line-height: 40px;
+}
+.text h3,
+.delius-regular {
+  color: rgba(40, 40, 39, 0.893);
+
+  font-family: "Delius", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.text,
+.delius-regular h1 {
+  font-family: "Delius", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.dd{
+  
+  padding: 5px;
+  background: conic-gradient(from 180deg , #4a80aab6,  #bed8fb,#a9c6ec ,#4a80aab6,  #bed8fb,#a9c6ec);
+  border-radius: 20px 30px;
+
+
+}
+.icon {
+  font-size: 30px;
+}
+
+.btn{
+  color: red;
+  padding: 20px;
+  
+}
+.btn button{
+  color: rgb(6, 6, 6);
+  border-radius: 30px 40px ;
+  padding: 8px;
+  font-family: "Delius", serif;
+  
+  background-image: linear-gradient(180deg,#4a80aab6, #bed8fb ,#a9c6ec ) ;
+  text-transform: capitalize;
+  text-shadow:5px 5px 6px  rgb(0, 0, 0);
+}

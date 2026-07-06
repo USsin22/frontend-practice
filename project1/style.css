@@ -1,0 +1,20 @@
+h1{
+    background-color: aqua;
+    font-family:   sans-serif;
+    font-size:29px;
+    font-weight: 800;
+    font-style: oblique;
+}
+.orr{
+    color: #ff0;
+}
+#p1{
+   border-style: double;
+   border-color: #348985;
+   border-width: 10px;
+   border-radius:10px;
+}
+#p3{
+    text-shadow: 3px 3px 5px ; 
+    margin: auto;
+}

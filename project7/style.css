@@ -1,0 +1,62 @@
+
+*{padding: 0;
+margin:0;
+}
+.menu{
+    background-color: #002;
+    width:260px;
+    height:100lvh;
+    padding: min(20px,8%);
+    color: #fff;
+    position: relative;
+
+
+}
+
+.profile{
+    display:flex;
+}
+.profile h2{
+    margin-right: 50px;
+    
+}
+ul {
+    list-style: none;
+    position: relative;
+}
+ul li a{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    line-height:5vh;
+    text-decoration: none;
+     padding: 10px;
+     margin: 5px 0;
+     border-radius: 20px;
+     color:whitesmoke;
+     text-align: center;
+     transition: 0.5s;
+     font-size: 1.3rem;
+}
+ul li a i{
+    font-size: 25px;
+}
+ul li a:hover , .active{
+    background-color: #ffffff55;
+    border-radius: 20px;
+}
+.log-out{
+    position: absolute;
+    bottom: 30px;
+    width:85%;
+    
+}
+.log-out a{
+    background-color:#a00;
+}
+.img-box img {
+    width: 50%;
+
+
+    
+}
